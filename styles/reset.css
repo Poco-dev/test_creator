@@ -1,0 +1,481 @@
+* {
+    font-family: 'Manrope', serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    border: none;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+button {
+    background: none;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #efefef;
+}
+
+#list-title {
+    padding-top: 32px;
+}
+
+#list-subtitle {
+    padding-top: 16px;
+    padding-bottom: 16px;
+    width: 80%;
+    text-align: center;
+}
+
+#list-add-button {
+    position: fixed;
+    z-index: 100;
+    border: solid 1px black;
+    padding-left: 24px;
+    padding-right: 24px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    bottom: 56px;
+    right: 56px;
+    border-radius: 6px;
+    font-size: 32px;
+}
+
+#add-button-text {
+    font-size: 30px;
+}
+
+#list-items {
+    border: 1px solid black;
+    display: flex;
+    width: 100%;
+    max-width: 720px;
+    border-radius: 6px;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+#screen-for-button {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: start;
+    width: 100%;
+    z-index: 50;
+    max-width: 720px;
+}
+
+.list-item-title {
+    list-style: none;
+    padding: 4px;
+    padding-left: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 12px;
+    margin-top: 8px;
+    margin-right: 12px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+}
+
+.list-item-title:hover {
+    background-color: #c0c0c0;
+}
+
+.bin {
+    width: 50px;
+    vertical-align: top;
+    text-align: center;
+    font-size: 30px;
+    padding: 0;
+    margin: 0;
+}
+
+.bin:hover {
+    cursor: pointer;
+}
+
+body {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+
+#testik {
+    background-color: white;
+    justify-content: start;
+    display: flex;
+    padding-left: 32px;
+    margin-top: 32px;
+    border-radius: 16px;
+    padding-top: 16px;
+    flex-flow: column;
+    padding-right: 16px;
+    width: 90%;
+    max-width: 720px;
+}
+
+#forSaveButton {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 16px;
+    width: 100%;
+}
+
+#schema {
+    position: absolute;
+    justify-content: start;
+    flex-direction: column;
+    display: flex;
+    height: 100%;
+    align-items: center;
+    width: 100%;
+    z-index: 100;
+}
+
+#testNameLabel {
+    padding-top: 16px;
+}
+
+.input {
+    border-radius: 6px;
+    border: 1px black solid;
+    padding-left: 4px;
+}
+
+#forQuestions {
+    display: flex;
+    flex-flow: row;
+    padding-top: 2px;
+    justify-content: space-between;
+    flex-direction: row;
+}
+
+.questions {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    padding-top: 12px;
+}
+
+#plusAndMinus {
+    max-width: 20%;
+    display: flex;
+    justify-content: end;
+}
+
+#end {
+    border: 1px black solid;
+    border-radius: 6px;
+    padding: 8px;
+}
+
+#repeat {
+    border: 1px black solid;
+    border-radius: 6px;
+    padding: 8px;
+}
+
+#testQuestion {
+    padding: 32px;
+}
+
+#testAnswers {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.testAnswer {
+    padding: 8px;
+    margin-left: 8px;
+    margin-right: 8px;
+    margin-bottom: 16px;
+    border-radius: 6px;
+    border: 1px black solid;
+}
+
+.button {
+    padding-left: 16px;
+    padding-right: 16px;
+    border: 1px solid black;
+    border-radius: 6px;
+    margin: 8px;
+    max-width: 50px;
+    max-height: 50px;
+}
+
+.hidden {
+    visibility: hidden;
+    opacity: 0;
+    transition:
+        visibility 0s,
+        opacity 0.5s ease;
+}
+
+.question {
+    display: flex;
+    flex-flow: column;
+    width: 100%;
+    padding-bottom: 12px;
+}
+
+.answer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-left: 8px;
+}
+
+.radio {
+    margin-right: 12px;
+}
+
+.answers {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    margin: 0;
+    padding-top: 8px;
+    padding-bottom: 4px;
+    padding-right: 8px;
+    justify-content: space-between;
+}
+
+.True {
+    background-color: #ccffb6;
+}
+
+.False {
+    background-color: #ffb6b6;
+}
+
+#saveTest {
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    max-width: 416px;
+    width: 100%;
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+}
+
+#saveTest :hover {
+    background-color: #efefef;
+}
+
+.forSomeQuestions {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 8px;
+}
+
+.addClasses {
+    background-color: gray;
+    opacity: 80%;
+}
+
+#test {
+    position: absolute;
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    height: 100vh;
+}
+
+#toTests {
+    border: 1px black solid;
+    margin: 8px;
+    padding: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+    border-radius: 6px;
+}
+
+#questions {
+    border: 1px black solid;
+    border-radius: 6px;
+    width: 100%;
+    margin-top: 32px;
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+    align-items: center;
+    min-height: 85%;
+    height: max-content;
+}
+
+.arrow {
+    border: 1px solid black;
+    border-radius: 20px;
+    width: 40px;
+    height: 40px;
+    margin-left: 16px;
+    margin-right: 16px;
+}
+
+#arrows {
+    padding-top: 48px;
+    padding-bottom: 48px;
+}
+
+#questionAndAnswers {
+    margin-top: 48px;
+    border-radius: 6px;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+}
+
+#buttonAndQuestions {
+    padding-left: 8px;
+    width: 15%;
+}
+
+h3 {
+    text-align: center;
+}
+
+.questionClick:hover {
+    cursor: pointer;
+    background-color: #efefef;
+}
+
+.inActive {
+    opacity: 0.5;
+}
+
+#modal-window-fone {
+    background-color: rgba(0, 0, 0, 0.5);
+    position: absolute;
+    justify-content: center;
+    display: flex;
+    height: 100vh;
+    align-items: start;
+    width: 100%;
+    z-index: 300;
+}
+
+#modal-window2 {
+    background-color: white;
+    width: 600px;
+    border-radius: 16px;
+    border: 1px black solid;
+    padding-top: 20px;
+    margin-top: 12px;
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+#modal-window1 {
+    background-color: white;
+    width: 600px;
+    border-radius: 16px;
+    border: 1px black solid;
+    padding-top: 20px;
+    margin-top: 12px;
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+#buttons {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    padding-top: 28px;
+    padding-bottom: 28px;
+}
+
+.buton {
+    width: 50%;
+    border-radius: 6px;
+}
+
+#results {
+    margin-top: 32px;
+}
+
+#understand {
+    margin-top: 24px;
+    margin-bottom: 24px;
+    width: 100%;
+    border-radius: 6px;
+}
+
+.padding {
+    padding-bottom: 8px;
+}
+
+.ans:hover {
+    cursor: pointer;
+    background-color: #efefef;
+}
+
+.selected {
+    border: 1px black solid;
+}
+
+.notSelected {
+    border: none;
+}
+
+#testNameAndOneQuestion {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+.testQuestion {
+    width: 60%;
+    margin: 8px;
+    display: flex;
+    justify-content: center;
+    border-radius: 6px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+@media (max-width: 760px) {
+    .input {
+        width: 100%;
+    }
+    .answer {
+        width: 100%;
+    }
+    .questions {
+        width: 70%;
+    }
+    #questions {
+        visibility: hidden;
+    }
+    #test {
+        flex-direction: column;
+    }
+    #testNameAndOneQuestion {
+        width: auto;
+    }
+    #buttonAndQuestions {
+        max-width: 80%;
+        margin-right: 8px;
+        width: 100%;
+        height: 80px;
+    }
+    #arrows {
+        visibility: hidden;
+    }
+}
